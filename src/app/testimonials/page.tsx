@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { etarBellotaFont } from '../../app/etarBellotaFont';
 
 const TestimonialsPage = () => {
@@ -62,7 +63,7 @@ const TestimonialsPage = () => {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ fontFamily: 'var(--font-etar-bellota), sans-serif' }}>Customer Testimonials</h1>
           <div className="flex items-center justify-center text-[#bdbdbd] py-6">
-            <a href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</a>
+            <Link href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</Link>
             <span className="mx-3">/</span>
             <span className="text-[#e2b279]">Testimonials</span>
           </div>
@@ -90,7 +91,7 @@ const TestimonialsPage = () => {
                 ))}
               </div>
               
-              <p className="text-[#bdbdbd] text-lg mb-6 italic">"{testimonial.content}"</p>
+              <p className="text-[#bdbdbd] text-lg mb-6 italic">&quot;{testimonial.content}&quot;</p>
               
               <div className="flex items-center">
                 <div className="flex-shrink-0 mr-4">

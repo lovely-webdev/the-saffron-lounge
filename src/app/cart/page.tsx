@@ -69,7 +69,7 @@ const CartPage = () => {
               </svg>
             </div>
             <h2 className="text-2xl font-bold text-white mb-4">Your cart is empty</h2>
-            <p className="text-[#bdbdbd] mb-8">Looks like you haven't added anything to your cart yet</p>
+            <p className="text-[#bdbdbd] mb-8">Looks like you haven&apos;t added anything to your cart yet</p>
             <Link href="/shop" className="inline-block px-8 py-4 bg-[#e2b279] text-[#111115] font-bold rounded-lg hover:bg-[#111115] hover:text-[#e2b279] border-2 border-[#e2b279] transition-all duration-300">
               Browse Menu
             </Link>

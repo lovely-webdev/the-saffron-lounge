@@ -1,4 +1,5 @@
 import { etarBellotaFont } from '../etarBellotaFont';
+import Link from 'next/link';
 
 export default function ServicesPage() {
 	return (
@@ -7,7 +8,7 @@ export default function ServicesPage() {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ fontFamily: 'var(--font-etar-bellota), sans-serif' }}>Our Services</h1>
           <div className="flex items-center justify-center text-[#bdbdbd] py-6">
-            <a href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</a>
+            <Link href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</Link>
             <span className="mx-3">/</span>
             <span className="text-[#e2b279]">Services</span>
           </div>
@@ -55,9 +56,9 @@ export default function ServicesPage() {
                 </svg>
               </div>
               <div>
-                <h3 className="text-2xl font-bold text-white mb-2">Chef's Tasting Menus</h3>
+                <h3 className="text-2xl font-bold text-white mb-2">Chef&apos;s Tasting Menus</h3>
                 <p className="text-[#bdbdbd]">
-                  Experience our chef's creativity with our seasonal tasting menus.
+                  Experience our chef&apos;s creativity with our seasonal tasting menus.
                   A curated selection of our finest dishes, paired with premium wines.
                 </p>
               </div>

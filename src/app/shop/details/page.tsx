@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const ShopDetailsPage = () => {
   const [quantity, setQuantity] = useState(1);
@@ -58,9 +59,9 @@ const ShopDetailsPage = () => {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Product Details</h1>
           <div className="flex items-center justify-center text-[#bdbdbd] py-6">
-            <a href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</a>
+            <Link href="/" className="hover:text-[#e2b279] transition-colors duration-300">Home</Link>
             <span className="mx-3">/</span>
-            <a href="/shop/grid" className="hover:text-[#e2b279] transition-colors duration-300">Shop</a>
+            <Link href="/shop/grid" className="hover:text-[#e2b279] transition-colors duration-300">Shop</Link>
             <span className="mx-3">/</span>
             <span className="text-[#e2b279]">Product Details</span>
           </div>

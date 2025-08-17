@@ -60,7 +60,7 @@ const Testimonials = () => {
                 ))}
               </div>
               
-              <p className="text-[#bdbdbd] text-lg mb-6 italic">"{testimonial.content}"</p>
+              <p className="text-[#bdbdbd] text-lg mb-6 italic">&quot;{testimonial.content}&quot;</p>
               
               <div className="flex items-center">
                 <div className="flex-shrink-0 mr-4">
